@@ -2,34 +2,34 @@
   "app": "BetterKids: Learn & Explore",
   "package": "com.kienphan.betterkids",
   "version": "1.0.6",
-  "versionCode": 505,
-  "released": "2026-11-19",
+  "versionCode": 506,
+  "released": "2026-12-22",
   "minAndroid": "7.0 (API 24)",
-  "releaseUrl": "https://github.com/airdropfi/app-downloads/releases/tag/betterkids-v1.0.6-b505",
-  "sourceRef": "d6666438c0a2e980a7bd10a3a1a9a3645d620f95",
-  "sourceSha": "d6666438c0a2e980a7bd10a3a1a9a3645d620f95",
+  "releaseUrl": "https://github.com/airdropfi/app-downloads/releases/tag/betterkids-v1.0.6-b506",
+  "sourceRef": "d16e1de83a88fb22277b2bb19ab49d47eef2b381",
+  "sourceSha": "d16e1de83a88fb22277b2bb19ab49d47eef2b381",
   "files": [
     {
       "abi": "arm64-v8a",
-      "versionCode": 2505,
-      "url": "https://github.com/airdropfi/app-downloads/releases/download/betterkids-v1.0.6-b505/BetterKids-1.0.6-arm64-v8a.apk",
-      "sha256": "a3da73be551cbdb40548acd68e66d5cbf3d95580397ff6b76e63ffbd2f000916",
-      "bytes": 50138145,
+      "versionCode": 2506,
+      "url": "https://github.com/airdropfi/app-downloads/releases/download/betterkids-v1.0.6-b506/BetterKids-1.0.6-arm64-v8a.apk",
+      "sha256": "76aedea7bcd1fc29294029c37ae8ef20cd735b060cba91fcd6e1fc4f5f452092",
+      "bytes": 50138181,
       "recommended": true
     },
     {
       "abi": "armeabi-v7a",
-      "versionCode": 1505,
-      "url": "https://github.com/airdropfi/app-downloads/releases/download/betterkids-v1.0.6-b505/BetterKids-1.0.6-armeabi-v7a.apk",
-      "sha256": "b68f145e13441cccc110f211c3458da8aad98078c65b632ecd181c1006837f15",
-      "bytes": 48033331
+      "versionCode": 1506,
+      "url": "https://github.com/airdropfi/app-downloads/releases/download/betterkids-v1.0.6-b506/BetterKids-1.0.6-armeabi-v7a.apk",
+      "sha256": "a553d5885a8173bae18a9e197fc60391e17158f8d31cba85ec6bdbf3260979b9",
+      "bytes": 48033367
     },
     {
       "abi": "universal",
-      "versionCode": 505,
-      "url": "https://github.com/airdropfi/app-downloads/releases/download/betterkids-v1.0.6-b505/BetterKids-1.0.6-universal.apk",
-      "sha256": "4fd4f24f541909caab04ad5678b7fd4cd50a4eab259e5f1e165827ffadaaf3d6",
-      "bytes": 105045696
+      "versionCode": 506,
+      "url": "https://github.com/airdropfi/app-downloads/releases/download/betterkids-v1.0.6-b506/BetterKids-1.0.6-universal.apk",
+      "sha256": "01f5c959f876a63fac95d8639da86dc8067b91ab44c5ad7b0686e20db9800538",
+      "bytes": 105111272
     }
   ],
   "appStore": "https://apps.apple.com/app/id6797240519"
